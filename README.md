@@ -32,20 +32,9 @@ mindset: keep learning, keep building
 
 **AI/ML:** FAISS · Sentence Transformers · PyTorch Geometric · NumPy · Pandas · NetworkX
 
-## ⌘ The numbers
+## ⌘ GitHub activity
 
 <div align="center">
-  <img width="49%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=vanshikar19&show_icons=true&hide_border=true&theme=tokyonight&title_color=C4B5FD&icon_color=A78BFA" />
-  <img width="49%" alt="Most used languages across public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vanshikar19&layout=compact&hide_border=true&theme=tokyonight&title_color=C4B5FD" />
-  <img width="80%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=vanshikar19&theme=tokyonight&hide_border=true&ring=8B5CF6&fire=C4B5FD&currStreakLabel=C4B5FD" />
-</div>
-
-## ⌘ Contribution activity
-
-<div align="center">
-  <img width="100%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=vanshikar19&bg_color=161225&color=C4B5FD&line=A78BFA&point=F5E9FF&area=true&hide_border=true" />
-</div>
-
-<div align="center">
-  <sub>Think deeply. Build intentionally. Stay curious.</sub>
+  <a href="https://github.com/vanshikar19?tab=repositories">Explore repositories</a> · <a href="https://github.com/vanshikar19#js-contribution-activity-description">Contribution calendar</a>
+  <p><sub>Think deeply. Build intentionally. Stay curious.</sub></p>
 </div>
