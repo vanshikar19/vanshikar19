@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="350" viewBox="0 0 960 350" role="img" aria-labelledby="title desc">
+<title id="title">Vanshika Rana | Where curiosity meets code</title>
+<desc id="desc">An indigo blueprint with a softly animated orbital constellation.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#13101e"/><stop offset="1" stop-color="#2a1d42"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#a78bfa" stop-opacity=".23"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+  <linearGradient id="ink"><stop stop-color="#f8f4ff"/><stop offset="1" stop-color="#c4b5fd"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#b4a2e0" stroke-width=".65" opacity=".11"/></pattern>
+  <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="clip"><rect width="960" height="350" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="960" height="350" fill="url(#bg)"/>
+  <rect width="960" height="350" fill="url(#grid)"/>
+  <circle cx="743" cy="169" r="210" fill="url(#halo)"/>
+  <path d="M36 48V28H56 M904 28H924V48 M36 302V322H56 M904 322H924V302" stroke="#987bc9" fill="none" stroke-width="1.4" opacity=".7"/>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+    <circle cx="58" cy="70" r="4" fill="#c4b5fd" filter="url(#glow)"><animate attributeName="opacity" values="1;.4;1" dur="3s" repeatCount="indefinite"/></circle>
+    <text x="73" y="74" font-size="12" fill="#c0a9e9" letter-spacing="2.6">VANSHIKAR19 / ONLINE</text>
+    <text x="56" y="270" font-size="13" fill="#bda8e4" letter-spacing="1.2">AI / ML  ·  SOFTWARE  ·  CREATIVE ENGINEERING</text>
+    <path d="M56 291H507" stroke="#9b7bd1" opacity=".42"/>
+    <text x="56" y="310" font-size="10" fill="#8f7cae" letter-spacing="2">LEARN   /   EXPERIMENT   /   BUILD</text>
+  </g>
+  <text x="54" y="145" fill="#f1ecff" font-family="Georgia, serif" font-size="50" font-weight="normal">Vanshika</text>
+  <text x="54" y="205" fill="url(#ink)" font-family="Georgia, serif" font-size="63" font-weight="bold">Rana</text>
+  <text x="56" y="235" font-family="Georgia, serif" fill="#bca9e1" font-style="italic" font-size="21">where curiosity meets code.</text>
+  <g transform="translate(745 175)">
+    <circle r="125" fill="none" stroke="#bda6f4" stroke-opacity=".17" stroke-dasharray="3 9"/>
+    <circle r="94" fill="none" stroke="#bda6f4" stroke-opacity=".18"/>
+    <g fill="none" stroke="#ac8ff0" stroke-width="1.2">
+      <ellipse rx="137" ry="51" transform="rotate(-28)" opacity=".5"/>
+      <ellipse rx="137" ry="51" transform="rotate(32)" opacity=".5"/>
+      <ellipse rx="137" ry="51" transform="rotate(90)" opacity=".38"/>
+    </g>
+    <path d="M-41 -27L0 -50 41 -27 41 27 0 50 -41 27Z M-41 -27L0 0 41 -27 M0 0V50 M0 -50V0 M-41 27L41 27" stroke="#d8c5ff" stroke-width="1.4" stroke-opacity=".85" fill="#9771e6" fill-opacity=".06"/>
+    <g fill="#f1e8ff" filter="url(#glow)"><circle cx="0" cy="-50" r="3.5"/><circle cx="41" cy="-27" r="3.5"/><circle cx="41" cy="27" r="3.5"/><circle cy="50" r="3.5"/><circle cx="-41" cy="27" r="3.5"/><circle cx="-41" cy="-27" r="3.5"/><circle r="5"/></g>
+    <g transform="rotate(-28)"><circle cx="137" r="4.5" fill="#e9d5ff" filter="url(#glow)"><animateMotion path="M0 0 A137 51 0 1 1 -274 0 A137 51 0 1 1 0 0" dur="10s" repeatCount="indefinite"/></circle></g>
+    <g transform="rotate(32)"><circle cx="-137" r="4" fill="#a78bfa" filter="url(#glow)"><animateMotion path="M0 0 A137 51 0 1 0 274 0 A137 51 0 1 0 0 0" dur="14s" repeatCount="indefinite"/></circle></g>
+    <circle cx="0" cy="-137" r="3" fill="#e9d5ff" opacity=".8"/>
+  </g>
+  <g fill="#c4b5fd" opacity=".55"><circle cx="589" cy="77" r="2"/><circle cx="873" cy="75" r="2"/><circle cx="613" cy="291" r="2"/><circle cx="890" cy="264" r="2"/></g>
+</g>
+</svg>
